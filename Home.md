@@ -46,3 +46,5 @@ If the data confirms that healthier individuals claim significantly lower amount
 #### Conclusion
 This comprehensive analysis of Medibuddy insurance data reveals key factors influencing claim amounts. By leveraging data visualization and statistical techniques, insurers can refine pricing models, introduce targeted policies, and promote healthier lifestyles among policyholders. Understanding demographic and health-related influences on claims helps insurers optimize risk management strategies and offer fair, customized policies to their customers.
 
+MY youtube: https://youtu.be/tCLVLF6aqMM
+
